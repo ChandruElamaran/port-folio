@@ -1,0 +1,142 @@
+/* ========== RESET STYLES ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ========== NAVBAR ========== */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 10%;
+  background: #222;
+  color: #fff;
+}
+
+nav .logo img {
+  width: 50px;
+  height: auto;
+  border-radius: 50%;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00bcd4;
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+/* ========== SECTIONS ========== */
+section {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* ========== SKILLS ========== */
+.skills-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.skills-container img {
+  width: 80px;
+  height: 80px;
+  transition: transform 0.3s;
+}
+
+.skills-container img:hover {
+  transform: scale(1.1);
+}
+
+/* ========== WORKS (PROJECTS) ========== */
+.works-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.works-container img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.works-container img:hover {
+  transform: scale(1.05);
+}
+
+/* ========== CONTACTS ========== */
+.contact-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.contact-container img {
+  width: 50px;
+  height: 50px;
+  transition: transform 0.3s;
+}
+
+.contact-container img:hover {
+  transform: scale(1.2);
+}
+
+/* ========== FOOTER ========== */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
